@@ -73,3 +73,22 @@
   </footer>
 </body>
 </html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Merci – Déneigement Pro</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#f4f8fb; text-align:center; padding:100px 20px; color:#1e3a8a; }
+    h1 { font-size:2.5em; }
+    p { font-size:1.2em; margin-top:20px; }
+    a { display:inline-block; margin-top:30px; padding:12px 25px; background:#2563eb; color:white; text-decoration:none; border-radius:5px; }
+  </style>
+</head>
+<body>
+  <h1>Merci 🎉</h1>
+  <p>Votre demande a bien été envoyée.<br>Nous vous contacterons rapidement.</p>
+  <a href="index.html">Retour à l'accueil</a>
+</body>
+</html>
