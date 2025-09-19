@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Déneigement Pro – Renouvellement de contrat</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background:#f4f8fb; color:#333; }
+    header { background:#1e3a8a; color:white; padding:20px; text-align:center; }
+    nav { margin-top:10px; }
+    nav a { color:white; margin:0 15px; text-decoration:none; font-weight:bold; }
+    .hero { background:url('https://images.unsplash.com/photo-1612206431868-14f58d7d0529?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80') center/cover no-repeat; color:white; text-align:center; padding:80px 20px; }
+    .hero h1 { font-size:3em; margin:0; text-shadow:2px 2px 5px rgba(0,0,0,0.6); }
+    .btn { display:inline-block; margin-top:20px; padding:12px 25px; background:#2563eb; color:white; text-decoration:none; font-weight:bold; border-radius:5px; }
+    section { padding:40px 20px; max-width:900px; margin:auto; }
+    h2 { color:#1e3a8a; margin-bottom:15px; }
+    form { display:grid; gap:15px; }
+    input, textarea, button { padding:12px; border:1px solid #ccc; border-radius:5px; font-size:1em; }
+    button { background:#2563eb; color:white; cursor:pointer; border:none; }
+    footer { background:#1e3a8a; color:white; text-align:center; padding:15px; margin-top:30px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Déneigement Pro</h1>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#renouvellement">Renouvellement</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>Votre hiver sans souci</h1>
+    <a href="#renouvellement" class="btn">Renouveler mon contrat</a>
+  </div>
+
+  <section id="services">
+    <h2>Nos services</h2>
+    <ul>
+      <li>Déneigement résidentiel</li>
+      <li>Déneigement commercial</li>
+      <li>Forfaits saisonniers adaptés à vos besoins</li>
+    </ul>
+  </section>
+
+  <section id="renouvellement">
+    <h2>Renouvellement de contrat</h2>
+    <p>Remplissez le formulaire ci-dessous pour renouveler facilement votre contrat.</p>
+    
+    <!-- Formulaire connecté à Formspree -->
+    <form action="https://formspree.io/f/xxxxxxxx" method="POST">
+      <input type="text" name="Nom" placeholder="Nom complet" required>
+      <input type="text" name="Adresse" placeholder="Adresse" required>
+      <input type="email" name="Courriel" placeholder="Courriel" required>
+      <input type="tel" name="Téléphone" placeholder="Téléphone" required>
+      <input type="text" name="Contrat" placeholder="Numéro de contrat (si applicable)">
+      <!-- Redirection -->
+      <input type="hidden" name="_redirect" value="confirmation.html">
+      <button type="submit">Envoyer ma demande</button>
+    </form>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>📞 418-714-4005<br>
+    📧 Tommybelanger11@icloud.com<br>
+    📍 Rivière-Du-Loup, QC</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Déneigement TB – Tous droits réservés</p>
+  </footer>
+</body>
+</html>
